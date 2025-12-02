@@ -15,7 +15,7 @@ then
   USER_RESULT=$($PSQL "SELECT user_id, games_played, best_game FROM users WHERE username='$USERNAME'")
 else
   IFS="|" read USER_ID GAMES_PLAYED BEST_GAME <<< "$USER_RESULT"
-  echo "Welcome back, $USERNAME! You have played $GAMES_PLAYED games, and your best_game took $BEST_GAME guesses."
+  echo "Welcome back, $USERNAME! You have played $GAMES_PLAYED games, and your best game took $BEST_GAME guesses."
 fi
 
 # Extract updated info
